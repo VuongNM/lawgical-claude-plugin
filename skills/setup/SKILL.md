@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Hướng dẫn kết nối và khắc phục sự cố plugin Lawgical — dùng khi người dùng vừa cài plugin, khi kết nối MCP thất bại, khi bị lỗi xác thực (unauthorized/401), hoặc khi hết hạn mức tra cứu trong ngày. Guides connecting the Lawgical MCP server and troubleshoots authorization and quota errors.
+description: Hướng dẫn kết nối và khắc phục sự cố plugin Lawgical — dùng khi người dùng vừa cài plugin, khi kết nối MCP thất bại, khi bị lỗi xác thực (unauthorized/401), hoặc khi hết hạn mức tra cứu. Guides connecting the Lawgical MCP server and troubleshoots authorization and quota errors.
 ---
 
 # Kết nối Lawgical
@@ -25,7 +25,8 @@ Hướng dẫn đầy đủ cho mọi nền tảng: <https://lawgical.vn/cai-dat
 
 ## Hạn mức
 
-- **Miễn phí** — 20 lượt tra cứu mỗi ngày, đặt lại lúc 00:00 giờ Việt Nam.
+- **Miễn phí** — có hạn mức lượt tra cứu; hạn mức ngày đặt lại lúc 00:00 giờ Việt Nam.
+  Con số chính xác và lúc mở lại có trong `get_account_status` (lệnh này không tính lượt).
 - **Trả phí** — không giới hạn.
 
 Tra cứu không ra kết quả **không bị tính lượt**. Chỉ những lần thực sự trả về nội
@@ -45,9 +46,10 @@ xem họ có đăng nhập đúng tài khoản đã đăng ký không.
 Cấu hình trong `.mcp.json` đã khai báo sẵn `oauth.clientId` cho trường hợp này.
 Nếu vẫn gặp lỗi, khả năng cao là bản plugin đã cũ — cập nhật plugin rồi thử lại.
 
-**Đã hết hạn mức trong ngày**
-`get_account_status` sẽ cho biết chính xác còn bao nhiêu lượt và khi nào đặt lại.
-Hạn mức đặt lại lúc nửa đêm giờ Việt Nam, hoặc nâng cấp để dùng không giới hạn.
+**Đã hết hạn mức**
+`get_account_status` sẽ cho biết chính xác còn bao nhiêu lượt và khi nào mở lại.
+Hạn mức ngày đặt lại lúc nửa đêm giờ Việt Nam; nếu tin nhắn ghi giờ mở lại thì chờ đến
+giờ đó, hoặc nâng cấp để dùng không giới hạn.
 
 **Không thấy công cụ Lawgical nào**
 Kiểm tra plugin đã được bật, và máy chủ MCP đã kết nối. Máy chủ cung cấp sáu công

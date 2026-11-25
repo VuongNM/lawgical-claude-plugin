@@ -31,8 +31,9 @@ Nếu không thấy công cụ nào, connector Lawgical chưa được kết n�
 
 ## Các công cụ và chi phí hạn mức
 
-Hạn mức tính **1 lượt cho mỗi lần gọi thành công**. Gói Miễn phí: **20 lượt/ngày**. Gói
-Trả phí: **không giới hạn**. Hạn mức đặt lại vào **00:00 giờ Việt Nam (ICT)**.
+Hạn mức tính **1 lượt cho mỗi lần gọi thành công**. Gói Miễn phí có hạn mức lượt tra cứu;
+con số chính xác và lúc mở lại có trong `get_account_status()` (lệnh này không tính lượt).
+Gói Trả phí: **không giới hạn**. Hạn mức ngày đặt lại vào **00:00 giờ Việt Nam (ICT)**.
 
 | Công cụ | Tính lượt? | Dùng để |
 |---|---|---|
@@ -217,9 +218,10 @@ cái cũ sẽ không bao giờ chạy được. Client MCP gắn token của nó
 ban đầu, nên một connector cũ sẽ gửi yêu cầu mà không kèm thông tin xác thực và lặp vô
 hạn. Xóa rồi thêm lại là hết.
 
-**"Không thể tra cứu: đã dùng hết 20/20 lượt tra cứu hôm nay."**
-Đã hết hạn mức ngày của gói Miễn phí, đặt lại vào 00:00 giờ Việt Nam.
-`get_account_status()` miễn phí và cho biết con số chính xác; gói Trả phí bỏ giới hạn này.
+**"Không thể tra cứu: đã dùng hết … lượt tra cứu miễn phí …"**
+Đã hết hạn mức của gói Miễn phí. Hạn mức ngày đặt lại vào 00:00 giờ Việt Nam; nếu tin nhắn
+ghi giờ mở lại thì chờ đến giờ đó. `get_account_status()` miễn phí và cho biết con số chính
+xác; gói Trả phí bỏ giới hạn này.
 Lưu ý các lần tra cứu không ra kết quả **không** bị tính, nên con số này chỉ gồm những
 lần thành công.
 

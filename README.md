@@ -83,8 +83,9 @@ Cộng một skill `setup` để xử lý lỗi kết nối và hạn mức.
 
 ## Hạn mức / Quota
 
-Miễn phí 20 lượt tra cứu mỗi ngày, đặt lại lúc 00:00 giờ Việt Nam. Gói trả phí
-không giới hạn. Tra cứu không ra kết quả không bị tính lượt.
+Gói Miễn phí: 7 ngày đầu không giới hạn, sau đó 8 lượt tra cứu mỗi ngày, tối đa 50
+lượt trong 30 ngày. Hạn mức ngày đặt lại lúc 00:00 giờ Việt Nam. Gói trả phí không
+giới hạn. Tra cứu không ra kết quả không bị tính lượt.
 
 ## Nguồn dữ liệu / Data source
 
