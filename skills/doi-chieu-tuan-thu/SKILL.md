@@ -13,14 +13,14 @@ Dùng khi người dùng muốn kiểm tra công ty hoặc quy trình của họ
    - `check_compliance` — cách nhanh nhất khi câu hỏi đã ở dạng tình huống cụ thể (ví dụ "công ty tôi lưu dữ liệu khách hàng ở nước ngoài có vi phạm không") — tool trả về thẳng các văn bản/đoạn liên quan.
    - Nếu người dùng chỉ định rõ một luật/nghị định, dùng `get_laws` (liệt kê Luật hiện hành theo từ khóa) hoặc `get_summary` (mục lục Chương/Điều) trước, rồi `get_document` để đọc toàn văn Điều liên quan.
 
-2. **Liệt kê từng nghĩa vụ/yêu cầu bắt buộc trong văn bản đó, kèm Điều — Khoản** — không suy đoán, chỉ liệt kê nghĩa vụ đã xác nhận có trong văn bản vừa tra cứu.
+2. **Liệt kê từng nghĩa vụ/yêu cầu bắt buộc trong văn bản đó, kèm Điều — Khoản** — không suy đoán, chỉ liệt kê nghĩa vụ đã xác nhận có trong văn bản vừa tra cứu. Mỗi nghĩa vụ kèm link Lawgical tới đúng đoạn luật (dòng **Link:** trong kết quả tra cứu, hoặc mẫu `#dieu-<số Điều>&q=<8 chữ đầu, nối bằng +>` ở đầu kết quả `get_document`), để người đọc mở ra kiểm tra.
 
 3. **Với mỗi nghĩa vụ, đánh giá dựa trên thông tin người dùng cung cấp (hỏi thêm nếu chưa đủ):**
    - Trạng thái: Đã tuân thủ / Chưa tuân thủ / Không áp dụng.
    - Mức độ ưu tiên: dựa trên chế tài nêu trong luật nếu có (ví dụ mức phạt hành chính, biện pháp khắc phục) — tra cứu qua Lawgical thay vì đoán mức phạt.
    - Bằng chứng cần có để chứng minh đã tuân thủ (ví dụ: hồ sơ đánh giá tác động, biên bản, chính sách nội bộ đã ban hành).
 
-4. **Tổng hợp thành checklist:** Yêu cầu pháp luật | Điều — Khoản | Trạng thái | Mức ưu tiên | Bằng chứng/Việc cần làm | Hạn chót (nếu luật quy định lộ trình). Nếu người dùng yêu cầu, xuất ra Word, Google Docs, hoặc Google Sheets để theo dõi.
+4. **Tổng hợp thành checklist:** Yêu cầu pháp luật | Điều — Khoản (kèm link) | Trạng thái | Mức ưu tiên | Bằng chứng/Việc cần làm | Hạn chót (nếu luật quy định lộ trình). Nếu người dùng yêu cầu, xuất ra Word, Google Docs, hoặc Google Sheets để theo dõi.
 
 5. **Nếu người dùng cung cấp tài liệu chính sách/quy trình nội bộ**, đối chiếu trực tiếp từng điều khoản trong tài liệu đó với từng nghĩa vụ đã liệt kê ở Bước 2, thay vì chỉ hỏi miệng — cho kết quả chính xác hơn.
 
