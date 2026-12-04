@@ -69,6 +69,12 @@ Vài thói quen tiết kiệm:
 6. Đọc đúng Điều/Khoản và trả lời từ chính văn bản.
 7. **Trích dẫn chính xác**: Điều / Khoản / Điểm, kèm số ký hiệu và Tình trạng hiệu lực.
    Không bao giờ diễn giải một nghĩa vụ pháp lý mà không chỉ ra điều luật.
+8. **Gắn link sau mỗi đoạn trích nguyên văn**, để người đọc mở đúng đoạn đó trên
+   lawgical.vn và tự kiểm tra. Kết quả `search_legal_docs` và `check_compliance` có sẵn
+   dòng **Link:** dưới mỗi Điều. Với đoạn bạn tự chọn trong `get_document`, ghép theo mẫu
+   ở đầu kết quả: `<trang văn bản>#dieu-<số Điều>&q=<8 chữ đầu của đoạn trích, nối bằng +>`.
+   Ví dụ:
+   `([Điều 9, Luật 91/2025/QH15](https://lawgical.vn/tra-cuu/van-ban/luat-91-2025-qh15#dieu-9&q=Điều+9.+Sự+đồng+ý+của+chủ+thể))`
 
 ## Tra một văn bản cụ thể
 
