@@ -33,7 +33,8 @@ Nếu không thấy công cụ nào, connector Lawgical chưa được kết n�
 
 Hạn mức tính **1 lượt cho mỗi lần gọi thành công**. Gói Miễn phí có hạn mức lượt tra cứu;
 con số chính xác và lúc mở lại có trong `get_account_status()` (lệnh này không tính lượt).
-Gói Trả phí: **không giới hạn**. Hạn mức ngày đặt lại vào **00:00 giờ Việt Nam (ICT)**.
+Gói Không giới hạn: không đếm lượt. Gói ngày và Gói tháng: tối đa **100 lượt mỗi ngày**.
+Hạn mức ngày đặt lại vào **00:00 giờ Việt Nam (ICT)**.
 
 | Công cụ | Tính lượt? | Dùng để |
 |---|---|---|
@@ -227,7 +228,7 @@ hạn. Xóa rồi thêm lại là hết.
 **"Không thể tra cứu: đã dùng hết … lượt tra cứu miễn phí …"**
 Đã hết hạn mức của gói Miễn phí. Hạn mức ngày đặt lại vào 00:00 giờ Việt Nam; nếu tin nhắn
 ghi giờ mở lại thì chờ đến giờ đó. `get_account_status()` miễn phí và cho biết con số chính
-xác; gói Trả phí bỏ giới hạn này.
+xác; gói Không giới hạn không đếm lượt, còn Gói ngày và Gói tháng có hạn mức 100 lượt mỗi ngày.
 Lưu ý các lần tra cứu không ra kết quả **không** bị tính, nên con số này chỉ gồm những
 lần thành công.
 
