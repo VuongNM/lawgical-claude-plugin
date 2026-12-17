@@ -38,7 +38,7 @@ Hạn mức ngày đặt lại vào **00:00 giờ Việt Nam (ICT)**.
 
 | Công cụ | Tính lượt? | Dùng để |
 |---|---|---|
-| `get_account_status()` | **Không — luôn miễn phí** | Xem gói, số lượt đã dùng/còn lại hôm nay, giờ đặt lại hạn mức, ngày gia hạn/hết hạn; với thành viên tổ chức: admin có cần cấp account hay gia hạn gói không |
+| `get_account_status()` | **Không — luôn miễn phí** | Xem gói, số lượt đã dùng/còn lại hôm nay, giờ đặt lại hạn mức, ngày gói hết hạn; với thành viên tổ chức: admin có cần cấp account hay gia hạn gói không |
 | `search_legal_docs(keywords)` | 1 lượt | **Bước đầu tiên.** Tìm theo từ khóa trên toàn kho |
 | `check_compliance(question)` | 1 lượt | Cùng cơ chế tìm, nhưng nhận đầu vào dạng câu hỏi. Trả về trích đoạn thô để **bạn** tự phân tích — không trả về kết luận |
 | `get_laws(tinh_trang, keyword, limit, offset)` | 1 lượt | Duyệt riêng **Luật** (do Quốc hội ban hành), không gồm Nghị định/Thông tư hướng dẫn |
@@ -231,6 +231,12 @@ ghi giờ mở lại thì chờ đến giờ đó. `get_account_status()` miễn
 xác; gói Không giới hạn không đếm lượt, còn Gói tháng có hạn mức 30 lượt mỗi ngày.
 Lưu ý các lần tra cứu không ra kết quả **không** bị tính, nên con số này chỉ gồm những
 lần thành công.
+
+**"Không thể tra cứu: đã dùng hết 30/30 lượt tra cứu hôm nay của gói tháng."**
+Người dùng đang dùng Gói tháng và đã tra đủ 30 lượt hôm nay. Lượt mở lại vào giờ ghi trong
+tin nhắn (00:00 giờ Việt Nam). Nói đúng như vậy với người dùng, và đừng tự gọi lại công cụ
+tra cứu trong hôm nay, trừ khi người dùng cho biết vừa đổi gói. Thành viên văn phòng dùng gói 30 lượt sẽ
+thấy "… hôm nay của account trong <tên văn phòng>.": xử lý giống vậy.
 
 **Không thấy công cụ nào.**
 Connector chưa được kết nối. Lawgical được thêm dưới dạng remote MCP server tại
