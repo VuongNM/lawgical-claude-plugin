@@ -27,7 +27,7 @@ Hướng dẫn đầy đủ cho mọi nền tảng: <https://lawgical.vn/cai-dat
 
 - **Miễn phí** — có hạn mức lượt tra cứu; hạn mức ngày đặt lại lúc 00:00 giờ Việt Nam.
   Con số chính xác và lúc mở lại có trong `get_account_status` (lệnh này không tính lượt).
-- **Gói ngày, Gói tháng** — tối đa 100 lượt mỗi ngày, cũng đặt lại lúc 00:00 giờ Việt Nam.
+- **Gói tháng** — tối đa 30 lượt mỗi ngày, cũng đặt lại lúc 00:00 giờ Việt Nam.
 - **Không giới hạn** — không đếm lượt.
 
 Tra cứu không ra kết quả **không bị tính lượt**. Chỉ những lần thực sự trả về nội
@@ -50,8 +50,8 @@ Nếu vẫn gặp lỗi, khả năng cao là bản plugin đã cũ — cập nh�
 **Đã hết hạn mức**
 `get_account_status` sẽ cho biết chính xác còn bao nhiêu lượt và khi nào mở lại.
 Hạn mức ngày đặt lại lúc nửa đêm giờ Việt Nam; nếu tin nhắn ghi giờ mở lại thì chờ đến
-giờ đó, hoặc mua một gói tại <https://lawgical.vn/dashboard> để tra tiếp ngay. Gói ngày và
-Gói tháng có 100 lượt mỗi ngày; gói Không giới hạn không đếm lượt.
+giờ đó, hoặc mua một gói tại <https://lawgical.vn/dashboard> để tra tiếp ngay. Gói tháng có
+30 lượt mỗi ngày; gói Không giới hạn không đếm lượt.
 
 **Không thấy công cụ Lawgical nào**
 Kiểm tra plugin đã được bật, và máy chủ MCP đã kết nối. Máy chủ cung cấp sáu công
